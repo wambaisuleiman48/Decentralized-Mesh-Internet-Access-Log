@@ -9,6 +9,11 @@ requirements = []
 path = 'contracts/Decentralized-Mesh-Internet-Access.clar'
 clarity_version = 3
 epoch = 3.1
+
+[contracts.QoS-Monitor]
+path = 'contracts/QoS-Monitor.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
