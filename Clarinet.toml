@@ -14,6 +14,11 @@ epoch = 3.1
 path = 'contracts/QoS-Monitor.clar'
 clarity_version = 3
 epoch = 3.1
+
+[contracts.Network-Insurance-Pool]
+path = 'contracts/Network-Insurance-Pool.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
